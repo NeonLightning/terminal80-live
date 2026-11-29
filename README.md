@@ -1,6 +1,6 @@
 # Terminal 80 Live Terminal
 
-Optional Kodi service that generates continuous fictional console output for the Terminal 80 skin.
+Optional Kodi service that generates continuous fictional console output for the Terminal 80 skin. Installing the skin alone does not install this service or the separate build wizard.
 
 The Kodi repository package is also mirrored in kodiskin/service.terminal80.live/ so Kodi can download it from the existing NeonLightning feed. This repository is the addon source and GitHub Pages home.
 

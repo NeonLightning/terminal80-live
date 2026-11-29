@@ -10,8 +10,8 @@ import xbmcgui
 LOG = "Terminal80.LiveLog"
 STATUS = "Terminal80.LiveStatus"
 BACKDROP = "Terminal80.LiveBackdrop"
-LOG_INTERVAL = 0.105
-BACKDROP_INTERVAL = 0.733
+LOG_INTERVAL = 0.16
+BACKDROP_INTERVAL = 1.05
 PROJECTS = ("SIGNAL", "RELAY", "SPECTRE", "PHANTOM", "VECTOR", "GHOST")
 CHANNELS = ("UPLINK", "REPLAY", "DECODE", "TRACE")
 PROMPT_COLOR = "TerminalLivePrompt"
@@ -169,7 +169,7 @@ def main():
 
             if active and now >= status_at:
                 home.setProperty(STATUS, make_status(rng, scene))
-                status_at = now + 0.8
+                status_at = now + 1.5
             wait = 1
             if active:
                 deadline = min(log.next_at, backdrop.next_at, status_at)
